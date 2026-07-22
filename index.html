@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="hi" data-lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>पर्चा · भारत में पेपर लीक और रद्द परीक्षाओं का रिकॉर्ड, 2014 से अब तक</title>
+    <meta
+      name="description"
+      content="पर्चा · भारत में 2014 से पेपर लीक और रद्द परीक्षाओं का सार्वजनिक रिकॉर्ड। NEET सहित हर आँकड़ा किसी सरकारी, न्यायालय या एजेंसी स्रोत से जुड़ा है।"
+    />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <meta property="og:site_name" content="Parcha" />
+    <meta property="og:title" content="पर्चा · भारत में पेपर लीक और रद्द परीक्षाओं का रिकॉर्ड" />
+    <meta property="og:description" content="भारत में 2014 से पेपर लीक और रद्द परीक्षाओं का सार्वजनिक रिकॉर्ड। NEET, प्रश्न पत्र लीक, परीक्षा रद्दीकरण। हर आँकड़ा स्रोत से जुड़ा।" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="hi_IN" />
+    <meta property="og:locale:alternate" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="/og.jpg" />
+
+    <link rel="stylesheet" href="/styles/tokens.css" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/timeline.css" />
+  </head>
+  <body>
+    <a class="skip" href="#timeline">Skip to the record</a>
+
+    <h1 class="visually-hidden">
+      <span class="l en">Parcha · A record of paper leaks and cancelled examinations in India, 2014 to present. NEET, NEET-UG 2026, paper leak, examination cancellation, शिक्षा.</span>
+      <span class="l hi">पर्चा · भारत में पेपर लीक और रद्द परीक्षाओं का रिकॉर्ड, 2014 से अब तक। नीट, NEET-UG 2026, प्रश्न पत्र लीक, परीक्षा रद्दीकरण, शिक्षा।</span>
+    </h1>
+
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="?"><span class="l en">Parcha</span><span class="l hi">पर्चा</span></a>
+        <div class="topbar-right">
+          <button type="button" class="filter-pill" id="filter-toggle" aria-haspopup="dialog">
+            <span class="l en">Filter</span><span class="l hi">छाँटें</span>
+            <span class="fcount" id="fcount" hidden></span>
+          </button>
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button type="button" data-setlang="en" class="lang-btn">EN</button>
+            <button type="button" data-setlang="hi" class="lang-btn active">हि</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. HERO -->
+      <section class="hero" id="top">
+        <div class="wrap">
+          <p class="hero-sub">
+            <span class="l en">2014 to present · A public record of</span>
+            <span class="l hi">2014 से अब तक · एक सार्वजनिक दस्तावेज़</span>
+          </p>
+          <p class="hero-number">
+            <span class="atleast"><span class="l en">At least</span><span class="l hi">कम से कम</span></span>
+            <span class="count" data-count-to="<!--HERO_FIGURE-->"><!--HERO_FIGURE_SCALE--></span>
+          </p>
+          <p class="hero-sentence">
+            <span class="l en">young students whose public examinations were reported leaked or cancelled in India.</span>
+            <span class="l hi">युवा छात्र जिनकी सार्वजनिक परीक्षाएँ भारत में लीक या रद्द होने की सूचना मिली।</span>
+          </p>
+
+          <div class="disclaimer">
+            <p class="disc disc-hi">पर्चा किसी राजनीतिक दल से संबद्ध नहीं है।</p>
+            <p class="disc disc-en">Parcha has no political affiliation and no funding. Every figure is drawn from a government answer, a court record, or an agency notice, and is linked to its source. <a href="https://github.com/ms-ai-in/parcha" target="_blank" rel="noopener noreferrer">The full dataset and its complete edit history are public.</a> Where no public figure exists, this record says so.</p>
+          </div>
+
+          <a class="scroll-cue" href="#scale">
+            <span class="l en">Scroll</span><span class="l hi">नीचे</span>
+            <span class="arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 2. SCALE BAND -->
+      <section class="scale" id="scale" aria-label="Totals">
+        <div class="wrap scale-grid"><!--STAT_BAND--></div>
+      </section>
+
+      <!-- 3. TIMELINE -->
+      <section class="timeline-section" id="timeline">
+        <div class="wrap">
+          <div class="timeline" id="timeline-spine"><!--TIMELINE--></div>
+          <p class="empty-state" id="empty-state" hidden>
+            <span class="l en">No records match this filter.</span>
+            <span class="l hi">इस छँटाई से कोई रिकॉर्ड मेल नहीं खाता।</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- 4. METHOD -->
+      <section class="method" id="method">
+        <div class="wrap method-wrap">
+          <h2><span class="l en">Method</span><span class="l hi">पद्धति</span></h2>
+
+          <div class="method-block">
+            <h3><span class="l en">What this is</span><span class="l hi">यह क्या है</span></h3>
+            <p>
+              <span class="l en">A record of publicly reported paper leaks and cancellations affecting competitive and public examinations in India, from 2014 to the present, including NEET. It is a static document. There is no backend, no account, no analytics, and no cookie.</span>
+              <span class="l hi">2014 से अब तक भारत की प्रतियोगी और सार्वजनिक परीक्षाओं को प्रभावित करने वाले, सार्वजनिक रूप से सूचित पेपर लीक और रद्दीकरण का अभिलेख, जिसमें नीट भी शामिल है। यह शिक्षा से जुड़ा एक स्थिर दस्तावेज़ है। कोई बैकएंड, खाता, एनालिटिक्स या कुकी नहीं है।</span>
+            </p>
+          </div>
+
+          <div class="method-block">
+            <h3><span class="l en">How records are collected</span><span class="l hi">अभिलेख कैसे एकत्र किए जाते हैं</span></h3>
+            <p>
+              <span class="l en">Each record begins from a primary source: a minister's answer in Parliament, a notice from the conducting body, a court order, or an agency press release. Figures are entered only as stated in those sources. Reporting from established news organisations is used to locate and date events, never as the sole basis for a number.</span>
+              <span class="l hi">हर अभिलेख किसी प्राथमिक स्रोत से शुरू होता है: संसद में मंत्री का उत्तर, आयोजक निकाय की सूचना, न्यायालय का आदेश, या एजेंसी की प्रेस विज्ञप्ति। आँकड़े केवल वैसे ही दर्ज किए जाते हैं जैसे उन स्रोतों में कहा गया हो। स्थापित समाचार संस्थानों की रिपोर्टिंग का उपयोग घटनाओं को खोजने और तिथि देने के लिए किया जाता है, किसी आँकड़े के एकमात्र आधार के रूप में कभी नहीं।</span>
+            </p>
+          </div>
+
+          <div class="method-block">
+            <h3><span class="l en">What verified means</span><span class="l hi">"सत्यापित" का अर्थ</span></h3>
+            <p>
+              <span class="l en">A record is marked verified only when its central facts, that a leak or cancellation was officially acknowledged and the figures shown, appear in a government or court document linked in its sources. A missing number is left as "No public accounting available." It is never filled with a zero or an estimate.</span>
+              <span class="l hi">किसी अभिलेख को सत्यापित तभी चिह्नित किया जाता है जब उसके केंद्रीय तथ्य, कि लीक या रद्दीकरण को आधिकारिक रूप से स्वीकार किया गया और दिखाए गए आँकड़े, उसके स्रोतों में जुड़े किसी सरकारी या न्यायालय दस्तावेज़ में मौजूद हों। अनुपलब्ध आँकड़े को "कोई सार्वजनिक लेखा उपलब्ध नहीं" के रूप में छोड़ा जाता है। इसे कभी शून्य या अनुमान से नहीं भरा जाता।</span>
+            </p>
+          </div>
+
+          <div class="method-block">
+            <h3><span class="l en">Coverage</span><span class="l hi">विस्तार</span></h3>
+            <p>
+              <span class="l en">Of the 13 years from 2014 to 2026, this record currently holds entries for 7. An empty year on the spine indicates the limit of this record, not the absence of events. It is never a claim that no leak occurred that year.</span>
+              <span class="l hi">2014 से 2026 तक के 13 वर्षों में से, इस अभिलेख में फ़िलहाल 7 वर्षों की प्रविष्टियाँ हैं। रीढ़ पर एक ख़ाली वर्ष इस अभिलेख की सीमा दर्शाता है, घटनाओं की अनुपस्थिति नहीं। यह कभी यह दावा नहीं है कि उस वर्ष कोई लीक नहीं हुआ।</span>
+            </p>
+          </div>
+
+          <div class="method-block">
+            <h3><span class="l en">Counting</span><span class="l hi">गणना</span></h3>
+            <p>
+              <span class="l en">Figures count examination registrations, not unique individuals. A student who sat three affected examinations appears three times in the total. All totals on this site are therefore a floor. Arrests and convictions are drawn from separate fields and separate sources, and are never merged.</span>
+              <span class="l hi">आँकड़े परीक्षा पंजीकरण गिनते हैं, विशिष्ट व्यक्तियों को नहीं। जिस छात्र ने तीन प्रभावित परीक्षाएँ दीं, वह कुल में तीन बार गिना जाता है। इसलिए इस साइट के सभी योग एक न्यूनतम सीमा हैं। गिरफ़्तारियाँ और दोषसिद्धि अलग-अलग क्षेत्रों और अलग-अलग स्रोतों से ली जाती हैं, और कभी मिलाई नहीं जातीं।</span>
+            </p>
+          </div>
+
+          <div class="method-block">
+            <h3><span class="l en">Deaths</span><span class="l hi">मौतें</span></h3>
+            <p>
+              <span class="l en">Reporting following the NEET-UG 2026 leak describes students who died by suicide. Reuters, citing local media, reported about a dozen. Al Jazeera reported more than 20. Al Jazeera also reported a figure of 12 attributed to protesters. No official count exists. These are deaths by suicide reported after the leak. They are not deaths during the protests, and this record does not merge the two.</span>
+              <span class="l hi">NEET-UG 2026 लीक के बाद की रिपोर्टिंग उन छात्रों का वर्णन करती है जिन्होंने आत्महत्या से मृत्यु को चुना। रॉयटर्स ने, स्थानीय मीडिया का हवाला देते हुए, लगभग एक दर्जन बताया। अल जज़ीरा ने 20 से अधिक बताया। अल जज़ीरा ने प्रदर्शनकारियों के हवाले से 12 का आँकड़ा भी बताया। कोई आधिकारिक गणना उपलब्ध नहीं है। ये लीक के बाद आत्महत्या से हुई मौतें हैं। ये प्रदर्शनों के दौरान हुई मौतें नहीं हैं, और यह अभिलेख दोनों को मिलाता नहीं है।</span>
+            </p>
+            <p class="method-cite">
+              <span class="l en">Sources: <a href="https://www.reuters.com/world/india/" target="_blank" rel="noopener noreferrer">Reuters, 21 July 2026</a>. Al Jazeera, <a href="https://www.aljazeera.com/news/2026/7/20/now-or-never-students-defy-delhi-lockdown-to-march-on-indias-parliament" target="_blank" rel="noopener noreferrer">20</a> and <a href="https://www.aljazeera.com/news/2026/7/21/wont-back-down-indian-student-protesters-return-after-police-crackdown" target="_blank" rel="noopener noreferrer">21 July 2026</a>.</span>
+              <span class="l hi">स्रोत: <a href="https://www.reuters.com/world/india/" target="_blank" rel="noopener noreferrer">रॉयटर्स, 21 जुलाई 2026</a>। अल जज़ीरा, <a href="https://www.aljazeera.com/news/2026/7/20/now-or-never-students-defy-delhi-lockdown-to-march-on-indias-parliament" target="_blank" rel="noopener noreferrer">20</a> और <a href="https://www.aljazeera.com/news/2026/7/21/wont-back-down-indian-student-protesters-return-after-police-crackdown" target="_blank" rel="noopener noreferrer">21 जुलाई 2026</a>।</span>
+            </p>
+          </div>
+
+          <div class="method-block">
+            <h3><span class="l en">Submit a correction</span><span class="l hi">सुधार भेजें</span></h3>
+            <p>
+              <span class="l en">There is deliberately no form and no input box on this site, so that nothing is logged about who submits what. Corrections go to one address, and should cite a government, court, or agency document. If a figure here conflicts with a primary source, the source wins.</span>
+              <span class="l hi">इस साइट पर जानबूझकर कोई फ़ॉर्म या इनपुट बॉक्स नहीं है, ताकि यह दर्ज न हो कि कौन क्या भेजता है। सुधार एक ही पते पर जाते हैं, और उनमें किसी सरकारी, न्यायालय या एजेंसी दस्तावेज़ का हवाला होना चाहिए। यदि यहाँ कोई आँकड़ा किसी प्राथमिक स्रोत से टकराता है, तो स्रोत मान्य है।</span>
+            </p>
+            <p class="method-email"><a href="mailto:parchavala@proton.me">parchavala@proton.me</a></p>
+          </div>
+
+          <div class="method-block" id="source-registry">
+            <h3><span class="l en">Primary source families</span><span class="l hi">प्राथमिक स्रोत परिवार</span></h3>
+            <ul class="source-families">
+              <li><a href="https://sansad.in" target="_blank" rel="noopener noreferrer">sansad.in</a> <span class="l en">Lok Sabha & Rajya Sabha questions and ministerial answers</span><span class="l hi">लोक सभा एवं राज्य सभा प्रश्न व मंत्री उत्तर</span></li>
+              <li><a href="https://pib.gov.in" target="_blank" rel="noopener noreferrer">pib.gov.in</a> <span class="l en">Ministry statements; the Public Examinations (Prevention of Unfair Means) Act, 2024</span><span class="l hi">मंत्रालय वक्तव्य; लोक परीक्षा (अनुचित साधन निवारण) अधिनियम, 2024</span></li>
+              <li><a href="https://nta.ac.in" target="_blank" rel="noopener noreferrer">nta.ac.in</a> <span class="l en">NTA public notices, cancellation and reschedule dates</span><span class="l hi">एनटीए सार्वजनिक सूचनाएँ, रद्दीकरण व पुनर्निर्धारण तिथियाँ</span></li>
+              <li><a href="https://www.sci.gov.in" target="_blank" rel="noopener noreferrer">sci.gov.in</a> · <a href="https://indiankanoon.org" target="_blank" rel="noopener noreferrer">indiankanoon.org</a> <span class="l en">Judgments and findings of fact</span><span class="l hi">निर्णय व तथ्य-निष्कर्ष</span></li>
+              <li><a href="https://ecourts.gov.in" target="_blank" rel="noopener noreferrer">ecourts.gov.in</a> <span class="l en">Case status for CBI and state prosecutions</span><span class="l hi">सीबीआई व राज्य अभियोजन के मामलों की स्थिति</span></li>
+              <li><a href="https://cbi.gov.in" target="_blank" rel="noopener noreferrer">cbi.gov.in</a> <span class="l en">Press releases on arrests</span><span class="l hi">गिरफ़्तारियों पर प्रेस विज्ञप्तियाँ</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <div class="wrap">
+        <p>
+          <span class="l en">A public record. No unsourced claim appears on this page. The data file is released for mirroring.</span>
+          <span class="l hi">एक सार्वजनिक अभिलेख। इस पृष्ठ पर कोई बिना-स्रोत दावा नहीं है। डेटा फ़ाइल प्रतिबिंबन हेतु जारी की गई है।</span>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Filter sheet (bottom sheet on mobile, dropdown on desktop) -->
+    <div class="filter-sheet" id="filter-sheet" hidden aria-modal="true" role="dialog">
+      <div class="sheet-backdrop" data-close-filter></div>
+      <div class="sheet-panel">
+        <div class="sheet-head">
+          <span class="sheet-title"><span class="l en">Filter the record</span><span class="l hi">अभिलेख छाँटें</span></span>
+          <button type="button" class="reset-btn" id="reset-filters" hidden><span class="l en">Reset</span><span class="l hi">रीसेट</span></button>
+          <button type="button" class="sheet-close" data-close-filter aria-label="Close"><span class="l en">Close</span><span class="l hi">बंद करें</span></button>
+        </div>
+        <div class="sheet-body"><!--FILTER_CHIPS--></div>
+      </div>
+    </div>
+
+    <!-- Share modal (progressive enhancement; hidden without JS) -->
+    <div class="share-modal" id="share-modal" hidden aria-modal="true" role="dialog">
+      <div class="share-backdrop" data-close-share></div>
+      <div class="share-panel">
+        <div class="share-preview" id="share-preview"></div>
+        <div class="share-sizes" role="group">
+          <button type="button" data-size="card" class="size-btn active"><span class="l en">Post</span><span class="l hi">पोस्ट</span></button>
+          <button type="button" data-size="status" class="size-btn"><span class="l en">Story</span><span class="l hi">स्टोरी</span></button>
+        </div>
+        <div class="share-actions">
+          <button type="button" data-share-to="whatsapp" class="share-do">WhatsApp</button>
+          <button type="button" data-share-to="instagram" class="share-do">Instagram</button>
+          <button type="button" data-share-to="copy" class="share-do ghost"><span class="l en">Copy</span><span class="l hi">कॉपी</span></button>
+          <button type="button" data-share-to="download" class="share-do ghost"><span class="l en">Download</span><span class="l hi">डाउनलोड</span></button>
+        </div>
+        <button type="button" data-close-share class="share-close-x" aria-label="Close">✕</button>
+      </div>
+    </div>
+
+    <!--DATA_JSON-->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

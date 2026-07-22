@@ -1,0 +1,13 @@
+{
+  "name": "Parcha",
+  "short_name": "Parcha",
+  "description": "A public record of reported paper leaks and cancelled examinations in India since 2014.",
+  "lang": "hi-IN",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f1ea",
+  "theme_color": "#f3f1ea",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

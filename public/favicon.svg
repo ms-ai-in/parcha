@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Parcha">
+  <rect width="64" height="64" rx="10" fill="#17150f"/>
+  <line x1="22" y1="12" x2="22" y2="52" stroke="#f3f1ea" stroke-width="3"/>
+  <circle cx="22" cy="19" r="4.5" fill="#f3f1ea"/>
+  <circle cx="22" cy="33" r="6.5" fill="#a12a17"/>
+  <circle cx="22" cy="47" r="4.5" fill="#f3f1ea"/>
+  <line x1="34" y1="20" x2="50" y2="20" stroke="#f3f1ea" stroke-width="3"/>
+  <line x1="34" y1="33" x2="50" y2="33" stroke="#f3f1ea" stroke-width="3"/>
+  <line x1="34" y1="46" x2="44" y2="46" stroke="#f3f1ea" stroke-width="3"/>
+</svg>

@@ -1,0 +1,46 @@
+/* Self-hosted Devanagari for guaranteed, optically-matched Hindi. */
+@import "@fontsource/noto-sans-devanagari/400.css";
+@import "@fontsource/noto-sans-devanagari/500.css";
+@import "@fontsource/noto-sans-devanagari/700.css";
+
+:root {
+  /* Ink on paper. Near-black on off-white, per brief. */
+  --paper: #f3f1ea;
+  --paper-2: #ece9df;
+  --ink: #17150f;
+  --ink-2: #47443a;
+  --ink-3: #726d5f;
+  --hair: #d6d2c5;
+  --hair-2: #c3bdac;
+
+  /* The single accent. Reserved for the accountability column only. */
+  --accent: #a12a17;
+
+  /* Type. Grotesque Latin (system), Noto Sans Devanagari for Hindi. */
+  --sans: "Helvetica Neue", Helvetica, "Arial Nova", Arial, "Inter",
+    system-ui, sans-serif;
+  --deva: "Noto Sans Devanagari", var(--sans);
+  --mono: "SFMono-Regular", "JetBrains Mono", ui-monospace, Menlo, monospace;
+
+  /* Fluid type scale. Nothing on the page falls below ~15px. */
+  --t-hero: clamp(3.6rem, 16vw, 9rem);
+  --t-stat: clamp(1.9rem, 7vw, 3.4rem);
+  --t-h2: clamp(1.6rem, 5vw, 2.4rem);
+  --t-h3: clamp(1.15rem, 3.4vw, 1.5rem);
+  --t-lead: clamp(1.15rem, 3.8vw, 1.5rem);
+  --t-body: clamp(1rem, 2.6vw, 1.0625rem);
+  --t-small: 0.9375rem;
+  --t-micro: 0.8125rem;
+
+  --wrap: 44rem;
+  --gutter: clamp(1.1rem, 5vw, 2.5rem);
+
+  --step: 0.5rem;
+  --radius: 2px;
+
+  --tnum: "tnum" 1, "lnum" 1;
+}
+
+:root[data-lang="hi"] {
+  --sans: var(--deva);
+}
