@@ -1,9 +1,9 @@
 # Parcha (पर्चा)
 
 A public record of reported paper leaks and cancelled examinations in Indian
-public examinations since 2014. Mobile-first, Hindi by default, static, no
-backend, no analytics, no cookies. Every figure on the page traces to a source
-link.
+public examinations since 2014. Live at https://parcha.fyi. Mobile-first,
+English by default with a Hindi toggle (URL-encoded), static, no backend, no
+analytics, no cookies. Every figure on the page traces to a source link.
 
 ## Principles
 
@@ -72,6 +72,23 @@ Where a total across all leaks is needed, use the Newslaundry count of 89
 authenticated cases between 2014 and 2024, cited as such. Do not enter the
 circulated figures of 152 leaks or 7.5 crore students; both originate from an
 unverified party-affiliated graphic and are used only as a lead list.
+
+## Life and motion
+
+The page is kept feeling current only from the data file, with no network at
+runtime. The `last_updated` field drives the hero dateline and the Method
+"records last added" note (edit it in one place). The hero figure counts up once
+on load; the arrests and convictions figures count up on first scroll into view
+(convictions counts up and lands on zero, which is the point). All count-ups
+respect `prefers-reduced-motion` and always rest on the correct final value.
+
+The ticking elapsed counters ("time since the NEET-UG 2026 leak", "convictions
+so far: zero") are **gated**: they only render when
+`elapsed_counters.verified` is `true` in `data/records.json`. That flag is
+currently `false` because the leak date is sourced to reporting, not to a primary
+document. To enable the counters, attach a primary source (an NTA notice or a
+court order) to `elapsed_counters.source` and set `verified: true`. Accuracy
+outranks the effect.
 
 ## Submit a correction
 

@@ -45,6 +45,19 @@ export function humanDate(iso, lang) {
   return `${d} ${months[m - 1]} ${y}`;
 }
 
+// Full-month form, used for the dateline and elapsed-counter source dates.
+const MONTHS_EN_LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const MONTHS_HI_LONG = ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्तूबर", "नवंबर", "दिसंबर"];
+export function humanDateLong(iso, lang) {
+  if (!iso) return null;
+  const [y, m, d] = iso.split("-").map(Number);
+  if (!y) return null;
+  const months = lang === "hi" ? MONTHS_HI_LONG : MONTHS_EN_LONG;
+  if (!m) return String(y);
+  if (!d) return `${months[m - 1]} ${y}`;
+  return `${d} ${months[m - 1]} ${y}`;
+}
+
 export function yearOf(iso) {
   if (!iso) return null;
   return Number(iso.slice(0, 4)) || null;

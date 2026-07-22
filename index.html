@@ -1,28 +1,30 @@
 <!doctype html>
-<html lang="hi" data-lang="hi">
+<html lang="en" data-lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>पर्चा · भारत में पेपर लीक और रद्द परीक्षाओं का रिकॉर्ड, 2014 से अब तक</title>
+    <title>Parcha · A record of paper leaks and cancelled examinations in India, 2014 to present</title>
     <meta
       name="description"
-      content="पर्चा · भारत में 2014 से पेपर लीक और रद्द परीक्षाओं का सार्वजनिक रिकॉर्ड। NEET सहित हर आँकड़ा किसी सरकारी, न्यायालय या एजेंसी स्रोत से जुड़ा है।"
+      content="Parcha is a public record of reported paper leaks and cancelled examinations in India since 2014, including NEET / नीट. Every figure links to a government, court, or agency source."
     />
     <meta name="color-scheme" content="light" />
+    <link rel="canonical" href="https://parcha.fyi/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href="/manifest.webmanifest" />
 
     <meta property="og:site_name" content="Parcha" />
-    <meta property="og:title" content="पर्चा · भारत में पेपर लीक और रद्द परीक्षाओं का रिकॉर्ड" />
-    <meta property="og:description" content="भारत में 2014 से पेपर लीक और रद्द परीक्षाओं का सार्वजनिक रिकॉर्ड। NEET, प्रश्न पत्र लीक, परीक्षा रद्दीकरण। हर आँकड़ा स्रोत से जुड़ा।" />
+    <meta property="og:title" content="Parcha · A record of paper leaks and cancelled examinations in India" />
+    <meta property="og:description" content="A public record of reported paper leaks and cancelled examinations in India since 2014. NEET, paper leak, examination cancellation, नीट, पेपर लीक. Every figure linked to a source." />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:url" content="https://parcha.fyi/" />
+    <meta property="og:image" content="https://parcha.fyi/og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:locale" content="hi_IN" />
-    <meta property="og:locale:alternate" content="en_IN" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:locale:alternate" content="hi_IN" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="/og.jpg" />
+    <meta name="twitter:image" content="https://parcha.fyi/og.jpg" />
 
     <link rel="stylesheet" href="/styles/tokens.css" />
     <link rel="stylesheet" href="/styles/base.css" />
@@ -45,8 +47,8 @@
             <span class="fcount" id="fcount" hidden></span>
           </button>
           <div class="lang-toggle" role="group" aria-label="Language">
-            <button type="button" data-setlang="en" class="lang-btn">EN</button>
-            <button type="button" data-setlang="hi" class="lang-btn active">हि</button>
+            <button type="button" data-setlang="en" class="lang-btn active">EN</button>
+            <button type="button" data-setlang="hi" class="lang-btn">हि</button>
           </div>
         </div>
       </div>
@@ -56,6 +58,9 @@
       <!-- 1. HERO -->
       <section class="hero" id="top">
         <div class="wrap">
+          <p class="dateline">
+            <span class="l en">Last updated · </span><span class="l hi">अंतिम अद्यतन · </span><!--DATELINE-->
+          </p>
           <p class="hero-sub">
             <span class="l en">2014 to present · A public record of</span>
             <span class="l hi">2014 से अब तक · एक सार्वजनिक दस्तावेज़</span>
@@ -72,6 +77,25 @@
           <div class="disclaimer">
             <p class="disc disc-hi">पर्चा किसी राजनीतिक दल से संबद्ध नहीं है।</p>
             <p class="disc disc-en">Parcha has no political affiliation and no funding. Every figure is drawn from a government answer, a court record, or an agency notice, and is linked to its source. <a href="https://github.com/ms-ai-in/parcha" target="_blank" rel="noopener noreferrer">The full dataset and its complete edit history are public.</a> Where no public figure exists, this record says so.</p>
+          </div>
+
+          <div class="elapsed" id="elapsed" hidden>
+            <div class="elapsed-item">
+              <span class="elapsed-value" data-elapsed>0</span>
+              <span class="elapsed-label"><span class="l en">since the NEET-UG 2026 paper leak was reported</span><span class="l hi">नीट-यूजी 2026 पेपर लीक के बाद से</span></span>
+              <span class="elapsed-src">
+                <span class="l en">Source · </span><span class="l hi">स्रोत · </span>
+                <span class="elapsed-date"></span> <a class="elapsed-link" href="#" target="_blank" rel="noopener noreferrer"></a>
+              </span>
+            </div>
+            <div class="elapsed-item">
+              <span class="elapsed-value" data-elapsed>0</span>
+              <span class="elapsed-label"><span class="l en">and convictions so far: zero</span><span class="l hi">और अब तक दोषसिद्धि: शून्य</span></span>
+              <span class="elapsed-src">
+                <span class="l en">Source · </span><span class="l hi">स्रोत · </span>
+                <span class="elapsed-date"></span> <a class="elapsed-link" href="#" target="_blank" rel="noopener noreferrer"></a>
+              </span>
+            </div>
           </div>
 
           <a class="scroll-cue" href="#scale">
@@ -101,6 +125,7 @@
       <section class="method" id="method">
         <div class="wrap method-wrap">
           <h2><span class="l en">Method</span><span class="l hi">पद्धति</span></h2>
+          <p class="method-updated"><span class="l en">Records last added · </span><span class="l hi">रिकॉर्ड अंतिम बार जोड़े गए · </span><!--DATELINE--></p>
 
           <div class="method-block">
             <h3><span class="l en">What this is</span><span class="l hi">यह क्या है</span></h3>
@@ -206,15 +231,17 @@
       <div class="share-panel">
         <div class="share-preview" id="share-preview"></div>
         <div class="share-sizes" role="group">
-          <button type="button" data-size="card" class="size-btn active"><span class="l en">Post</span><span class="l hi">पोस्ट</span></button>
-          <button type="button" data-size="status" class="size-btn"><span class="l en">Story</span><span class="l hi">स्टोरी</span></button>
+          <button type="button" data-size="card" class="size-btn active"><span class="size-name"><span class="l en">Post</span><span class="l hi">पोस्ट</span></span><span class="size-dim">1080×1350</span></button>
+          <button type="button" data-size="status" class="size-btn"><span class="size-name"><span class="l en">Story</span><span class="l hi">स्टोरी</span></span><span class="size-dim">1080×1920</span></button>
         </div>
         <div class="share-actions">
           <button type="button" data-share-to="whatsapp" class="share-do">WhatsApp</button>
           <button type="button" data-share-to="instagram" class="share-do">Instagram</button>
+          <button type="button" data-share-to="facebook" class="share-do">Facebook</button>
           <button type="button" data-share-to="copy" class="share-do ghost"><span class="l en">Copy</span><span class="l hi">कॉपी</span></button>
           <button type="button" data-share-to="download" class="share-do ghost"><span class="l en">Download</span><span class="l hi">डाउनलोड</span></button>
         </div>
+        <p class="share-msg" id="share-msg" role="status" aria-live="polite" hidden></p>
         <button type="button" data-close-share class="share-close-x" aria-label="Close">✕</button>
       </div>
     </div>

@@ -1,9 +1,20 @@
 {
   "_about": "Parcha is a public record of reported paper leaks and cancellations in Indian public examinations since 2014. Figures are entered only as stated in the linked sources. A missing figure is null and renders as 'No public accounting available', never as zero. Death figures are never summed; each carries its own sources and is shown as a reported range. 'verified': true means the central facts (that a leak or cancellation was officially acknowledged, and the figures shown) appear in a government or court source linked in that record. Corrections must cite a government, court, or agency document. Where a total across all leaks is needed, use the Newslaundry count of 89 authenticated cases between 2014 and 2024. Do not enter the circulated figures of 152 leaks or 7.5 crore students; both originate from an unverified party-affiliated graphic.",
-  "_schema_version": 2,
+  "_schema_version": 3,
+  "last_updated": "2026-07-22",
+  "elapsed_counters": {
+    "neet_ug_2026_leak_reported_date": "2026-05-03",
+    "verified": false,
+    "source": {
+      "title": "NEET-UG 2026 leak, overview (awaiting a primary source: NTA notice or court order)",
+      "url": "https://en.wikipedia.org/wiki/2026_NEET_controversy",
+      "date": "2026-05-03"
+    }
+  },
   "records": [
     {
       "id": "neet-ug-2026",
+      "face_source": { "en": "Al Jazeera, 2026", "hi": "अल जज़ीरा, 2026" },
       "exam_name": "NEET-UG 2026",
       "exam_name_hi": "NEET-UG 2026",
       "conducting_body": "National Testing Agency (NTA)",
@@ -49,6 +60,7 @@
     },
     {
       "id": "otet-special-2025",
+      "face_source": { "en": "OTV, 2025", "hi": "ओटीवी, 2025" },
       "exam_name": "Special OTET 2025",
       "exam_name_hi": "विशेष OTET 2025",
       "conducting_body": "Board of Secondary Education, Odisha (BSE Odisha)",
@@ -84,6 +96,7 @@
     },
     {
       "id": "neet-ug-2024",
+      "face_source": { "en": "Supreme Court of India, 2024", "hi": "भारत का उच्चतम न्यायालय, 2024" },
       "exam_name": "NEET-UG 2024",
       "exam_name_hi": "NEET-UG 2024",
       "conducting_body": "National Testing Agency (NTA)",
@@ -122,6 +135,7 @@
     },
     {
       "id": "up-police-constable-2024",
+      "face_source": { "en": "The Tribune, 2024", "hi": "द ट्रिब्यून, 2024" },
       "exam_name": "UP Police Constable Recruitment 2024",
       "exam_name_hi": "उत्तर प्रदेश पुलिस आरक्षी भर्ती 2024",
       "conducting_body": "UP Police Recruitment & Promotion Board (UPPRPB)",
@@ -159,6 +173,7 @@
     },
     {
       "id": "ugc-net-2024-06",
+      "face_source": { "en": "Physics Wallah, 2024", "hi": "फ़िज़िक्स वाला, 2024" },
       "exam_name": "UGC-NET June 2024",
       "exam_name_hi": "UGC-NET जून 2024",
       "conducting_body": "National Testing Agency (NTA)",
@@ -195,6 +210,7 @@
     },
     {
       "id": "uppsc-ro-aro-2024",
+      "face_source": { "en": "News9, 2024", "hi": "न्यूज़9, 2024" },
       "exam_name": "UPPSC RO/ARO Preliminary 2023",
       "exam_name_hi": "UPPSC RO/ARO प्रारंभिक 2023",
       "conducting_body": "Uttar Pradesh Public Service Commission (UPPSC)",
@@ -231,6 +247,7 @@
     },
     {
       "id": "bpsc-67-2022",
+      "face_source": { "en": "Scroll.in, 2022", "hi": "स्क्रॉल, 2022" },
       "exam_name": "BPSC 67th Combined Preliminary 2022",
       "exam_name_hi": "BPSC 67वीं संयुक्त प्रारंभिक 2022",
       "conducting_body": "Bihar Public Service Commission (BPSC)",
@@ -267,6 +284,7 @@
     },
     {
       "id": "reet-2021-l2",
+      "face_source": { "en": "ANI, 2022", "hi": "एएनआई, 2022" },
       "exam_name": "REET 2021, Level 2",
       "exam_name_hi": "REET 2021, स्तर 2",
       "conducting_body": "Board of Secondary Education, Rajasthan (BSER)",
@@ -303,6 +321,7 @@
     },
     {
       "id": "rpsc-si-2021",
+      "face_source": { "en": "The Print, 2023", "hi": "द प्रिंट, 2023" },
       "exam_name": "RPSC Sub-Inspector Recruitment 2021",
       "exam_name_hi": "RPSC उप-निरीक्षक भर्ती 2021",
       "conducting_body": "Rajasthan Public Service Commission (RPSC)",
@@ -339,6 +358,7 @@
     },
     {
       "id": "rpsc-teacher-gk-2022",
+      "face_source": { "en": "Careers360, 2022", "hi": "करियर्स360, 2022" },
       "exam_name": "RPSC 2nd Grade Teacher (GK) 2022",
       "exam_name_hi": "RPSC द्वितीय श्रेणी शिक्षक (सामान्य ज्ञान) 2022",
       "conducting_body": "Rajasthan Public Service Commission (RPSC)",
@@ -375,6 +395,7 @@
     },
     {
       "id": "tspsc-group1-2023",
+      "face_source": { "en": "The Siasat Daily, 2023", "hi": "सियासत डेली, 2023" },
       "exam_name": "TSPSC Group-I Preliminary 2022",
       "exam_name_hi": "TSPSC ग्रुप-1 प्रारंभिक 2022",
       "conducting_body": "Telangana State Public Service Commission (TSPSC)",
@@ -411,6 +432,7 @@
     },
     {
       "id": "gujarat-head-clerk-2021",
+      "face_source": { "en": "India.com, 2022", "hi": "इंडिया डॉट कॉम, 2022" },
       "exam_name": "GSSSB Head Clerk Recruitment 2021",
       "exam_name_hi": "GSSSB हेड क्लर्क भर्ती 2021",
       "conducting_body": "Gujarat Subordinate Services Selection Board (GSSSB)",
@@ -447,6 +469,7 @@
     },
     {
       "id": "assam-si-2020",
+      "face_source": { "en": "The Sentinel, 2020", "hi": "द सेंटिनल, 2020" },
       "exam_name": "Assam Police Sub-Inspector Recruitment 2020",
       "exam_name_hi": "असम पुलिस उप-निरीक्षक भर्ती 2020",
       "conducting_body": "State Level Police Recruitment Board, Assam (SLPRB)",
@@ -483,6 +506,7 @@
     },
     {
       "id": "uksssc-2022",
+      "face_source": { "en": "Careers360, 2022", "hi": "करियर्स360, 2022" },
       "exam_name": "UKSSSC Graduate-Level Recruitment 2021",
       "exam_name_hi": "UKSSSC स्नातक-स्तर भर्ती 2021",
       "conducting_body": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
@@ -519,6 +543,7 @@
     },
     {
       "id": "wbssc-2016",
+      "face_source": { "en": "Supreme Court of India, 2025", "hi": "भारत का उच्चतम न्यायालय, 2025" },
       "exam_name": "WBSSC 2016 Teacher & Staff Recruitment",
       "exam_name_hi": "WBSSC 2016 शिक्षक और कर्मचारी भर्ती",
       "conducting_body": "West Bengal School Service Commission (WBSSC)",

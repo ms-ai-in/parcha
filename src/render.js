@@ -169,20 +169,24 @@ export function computeTotals(records) {
 
 export function heroFigure(totals) {
   return {
-    plain: groupIndian(totals.candidates),
+    plain: String(totals.candidates), // raw integer for data-count-to (no commas)
     en: scaleLabel(totals.candidates, "en"),
     hi: scaleLabel(totals.candidates, "hi"),
   };
 }
 
 export function statBandHTML(totals) {
-  const item = (labelKey, en, hi, cls = "") =>
-    `<div class="stat-cell ${cls}"><span class="stat-num">${bi(esc(en), esc(hi))}</span><span class="stat-lbl">${lbl(labelKey)}</span></div>`;
+  // countTo present => the accountability figures that count up on scroll-in.
+  const item = (labelKey, en, hi, cls = "", countTo = null) => {
+    const attr = countTo == null ? "" : ` data-count-to="${countTo}"`;
+    const numCls = countTo == null ? "stat-num" : "stat-num stat-count";
+    return `<div class="stat-cell ${cls}"><span class="${numCls}"${attr}>${bi(esc(en), esc(hi))}</span><span class="stat-lbl">${lbl(labelKey)}</span></div>`;
+  };
   return `
 ${item("stat_exams", groupIndian(totals.exams), groupIndian(totals.exams))}
 ${item("stat_students", scaleLabel(totals.candidates, "en"), scaleLabel(totals.candidates, "hi"))}
-${item("stat_arrests", groupIndian(totals.arrests), groupIndian(totals.arrests))}
-${item("stat_convictions", groupIndian(totals.convictions), groupIndian(totals.convictions), "accent")}`;
+${item("stat_arrests", groupIndian(totals.arrests), groupIndian(totals.arrests), "", totals.arrests)}
+${item("stat_convictions", groupIndian(totals.convictions), groupIndian(totals.convictions), "accent", totals.convictions)}`;
 }
 
 // ---- Filter options ------------------------------------------------------
